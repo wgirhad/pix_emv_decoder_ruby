@@ -1,0 +1,32 @@
+# Ignore Ruby-specific files and directories
+.bundle/
+/vendor/bundle/
+.ruby-version
+.ruby-gemset
+.rvmrc
+*.gem
+*.rbc
+*.o
+*.so
+*.swp
+*.bak
+*.orig
+.env
+.DS_Store
+
+# Ignore editor and IDE specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore test-related files
+/coverage/
+/spec/tmp/
+
+# Ignore compiled assets
+/node_modules/
+/yarn-error.log
+
+# Gem specific files (if you are developing a gem)
+pkg/
