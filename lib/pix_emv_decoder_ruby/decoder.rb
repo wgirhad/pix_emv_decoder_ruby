@@ -6,7 +6,7 @@ module PixEmvDecoderRuby
       result = {}
       pointer = 0
 
-      while true
+      loop do
         pointer, key, value = pick_next(pointer, emv, base)
 
         break if key.nil?

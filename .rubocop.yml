@@ -1,0 +1,25 @@
+plugins:
+  - rubocop-rspec
+
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.1
+
+Layout/LineLength:
+  Exclude:
+    - 'spec/**/*.rb'
+
+Metrics/BlockLength:
+  Exclude:
+    - 'spec/**/*.rb'
+
+Metrics/ClassLength:
+  Exclude:
+    - 'lib/pix_emv_decoder_ruby/types/transaction_currency.rb'
+
+Metrics/MethodLength:
+  Exclude:
+    - 'lib/pix_emv_decoder_ruby/types/transaction_currency.rb'
+
+Style/Documentation:
+  Enabled: false
